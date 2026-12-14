@@ -1,0 +1,3 @@
+# Lien propre et permanent à partager : .../invitation sert la page d'accueil
+/invitation    /index.html    200
+/invitation/   /index.html    200
